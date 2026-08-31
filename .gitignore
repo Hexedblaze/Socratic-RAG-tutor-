@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Local databases / vector stores
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Build / generated files
+build/
+dist/
+*.egg-info/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+# Model files
+Cosmos3-Nano-MLX-8bit/
+
+# Generated output
+output/
+
+# VS Code
+.vscode/
